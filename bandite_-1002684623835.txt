@@ -1,0 +1,530 @@
+» Toretu_Checker «
+
+Lista de palabras y términos prohibidos en éste grupo:
+
+50%
+50(+)
+al 50
+al 50%
+temu al 50
+shein al 50
+bin
+bines
+bins(+)
+bines(+)
+bin full
+full bin
+fullz
+fullz(+)
+full shipping
+full shpiping
+shpiping
+shipping
+shipping(+)
+as shipping
+tengo bin
+tengo bins
+tengo fullz
+tengo && bin
+tengo && bins
+tengo && fullz
+el bin
+el bins
+el && bin
+el && bins
+paso bin
+paso bins
+paso && bin
+paso && bins
+saco bin
+saco && bin
+saco && bins
+masa labra
+masa && labra
+ucal
+bin ucal
+ucal bin
+ucal && bin
+bin fullz
+fullz bin
+full && bin
+full && shipping
+full && shpiping
+permuto bin
+permuto bins
+permuto fullz
+permuta bin
+permuta bins
+permuta fullz
+cambio bin
+cambio bins
+cambio fullz
+compro bin
+compro bins
+compro fullz
+quien && tiene && bin
+quien && tiene && bins
+quien && tiene && fullz
+quien && pasa && bin
+quien && pasa && bins
+quien && pasa && fullz
+vendo bin
+vendo bins
+vendo fullz
+vendo && bin
+vendo && bins
+vendo && fullz
+vendo && shipping
+vendo && logs
+logs
+log
+logs(+)
+cookie
+cookies
+cookies(+)
+scrapper
+scrapper(+)
+scrapper.vip
+scrap(+)
+checker
+checker(+)
+database
+datab(+)
+cc
+cc(+)
+charged
+chargeback
+buso
+cambio
+permuto
+permuta
+saco live
+sacar live
+saco && live
+lives
+live(+)
+base de datos
+base && datos
+listas && fullz
+tarjeta
+tarjetas
+cvv
+cvv(+)
+carding
+carder
+carders
+skimmer
+paypal hack
+paypal
+account
+accounts
+account(+)
+cuentas
+cuenta
+cuentas(+)
+giftcard
+gift card
+giftcards
+giftcards(+)
+vpn(+)
+proxies
+proxy
+ransomware
+spam(+)
+phish(+)
+phishing
+hack
+hacker
+hacking
+crack
+cracked
+cracks
+warez
+dump
+dumps
+track1
+track2
+ccn
+cclive
+paypal && login
+paypal && full
+paypal && acceso
+temu && bin
+shein && bin
+temu && bines
+shein && bines
+vendo
+vendo(+)
+compro
+compro(+)
+busco
+busco(+)
+permuto(+)
+permuta(+)
+cambio(+)
+cambiar
+cambiar(+)
+paso
+paso(+)
+saco
+saco(+)
+tengo
+tengo(+)
+boin
+boin(+)
+ivn
+ivn(+)
+binomio
+binomio(+)
+ucal(+)
+ucal && bines
+db
+temu
+temu(+)
+shein
+shein(+)
+nike
+nike(+)
+didi
+didifood
+didi(+)
+walmart
+walmart(+)
+amazon
+amazon(+)
+prime
+prime(+)
+# combinaciones
+quien && tiene && bines
+quien && tiene && boin
+quien && tiene && ivn
+quien && tiene && cc
+quien && tiene && logs
+quien && tiene && cookies
+quien && pasa && bines
+quien && pasa && boin
+quien && pasa && ivn
+quien && pasa && cc
+quien && pasa && logs
+quien && pasa && cookies
+quien && vende && bin
+quien && vende && bins
+quien && vende && bines
+quien && vende && cc
+quien && vende && logs
+quien && vende && cookies
+quien && cambia && bin
+quien && cambia && bins
+quien && cambia && bines
+quien && cambia && cc
+quien && cambia && logs
+quien && cambia && cookies
+quien && permuta && bin
+quien && permuta && bins
+quien && permuta && bines
+quien && permuta && cc
+quien && permuta && logs
+quien && permuta && cookies
+quien && busca && bin
+quien && busca && bins
+quien && busca && bines
+quien && busca && cc
+quien && busca && logs
+quien && busca && cookies
+quien && compra && bin
+quien && compra && bins
+quien && compra && bines
+quien && compra && cc
+quien && compra && logs
+quien && compra && cookies
+# verbos + palabras
+vendo && bines
+vendo && boin
+vendo && ivn
+vendo && cc
+vendo && cookies
+vendo && base
+vendo && database
+vendo && db
+vendo && scrapper
+compro && bin
+compro && bins
+compro && bines
+compro && boin
+compro && ivn
+compro && cc
+compro && logs
+compro && cookies
+compro && scrapper
+busco && bin
+busco && bins
+busco && bines
+busco && boin
+busco && ivn
+busco && cc
+busco && logs
+busco && cookies
+busco && scrapper
+permuto && bin
+permuto && bins
+permuto && bines
+permuto && boin
+permuto && ivn
+permuto && cc
+permuto && logs
+permuto && cookies
+permuto && scrapper
+permuta && bin
+permuta && bins
+permuta && bines
+permuta && boin
+permuta && ivn
+permuta && cc
+permuta && logs
+permuta && cookies
+permuta && scrapper
+cambio && bin
+cambio && bins
+cambio && bines
+cambio && boin
+cambio && ivn
+cambio && cc
+cambio && logs
+cambio && cookies
+cambio && scrapper
+cambiar && bin
+cambiar && bins
+cambiar && bines
+cambiar && boin
+cambiar && ivn
+cambiar && cc
+cambiar && logs
+cambiar && cookies
+cambiar && scrapper
+paso && bines
+paso && boin
+paso && ivn
+paso && cc
+paso && logs
+paso && cookies
+paso && scrapper
+saco && bines
+saco && boin
+saco && ivn
+saco && cc
+saco && logs
+saco && cookies
+saco && scrapper
+# extras
+gift && card
+gift && cards
+logs && cookies
+cookies && fullz
+cookies && base
+cookies && database
+cookies && db
+activo
+activo(+)
+estoy activo
+quien quiere
+quien && quiere
+quien && quiera
+quien && busca
+quien && necesite
+quien && tenga
+quien && pasa
+quien && vende
+quien && cambia
+quien && compra
+quien && permuta
+barato
+barato(+)
+baratito
+precio bajo
+barato && full
+barato && bin
+el que quiera
+el que quiera privado
+el que && quiera && privado
+privado
+priv
+priv(+)
+dm
+dme
+dms
+enviame mensaje
+envíame mensaje
+envíame && mensaje
+mandame mensaje
+mándame mensaje
+mandame && mensaje
+mándame && mensaje
+paso al priv
+paso && priv
+paso && privado
+pásalo privado
+pásalo priv
+por priv
+por && priv
+por && privado
+al priv
+al && priv
+al && privado
+direct message
+direct && message
+mensaje directo
+mensaje && directo
+pásame && mensaje
+manda && dm
+envía && dm
+paso && dm
+doy && priv
+hablame priv
+hablame && priv
+hablame privado
+hablame && privado
+hablame dm
+hablame && dm
+cambio proxy
+cambio proxys
+cambio pia
+cambio pregunten
+cambio qlq
+cambio sacando
+cambio scam
+cambio scammer
+cambio shein
+cambio shop
+cambio temu
+cambio usa
+cambio walmart
+cambio yap
+cambio ahli
+cambio ahliexpress
+cambio ali
+cambio aliexpress
+cambio chc
+cambio cc
+cambio dhrop
+cambio drop
+cambio ehscriban
+cambio ehscriben
+cambio escriban
+cambio escriben
+cambio ghpay
+cambio gpay
+cambio khlk
+cambio khlq
+cambio klk
+cambio klq
+cambio lhleguen
+cambio lleguen
+cambio phia
+cambio phregunten
+cambio phroxy
+cambio phroxys
+cambio qhlq
+cambio shacando
+cambio shcam
+cambio shcammer
+cambio shhein
+cambio shhop
+cambio themu
+cambio uhsa
+cambio whalmart
+cambio yhap
+compro && ali
+compro && aliexpress
+compro && drop
+compro && escriban
+compro && escriben
+compro && gpay
+compro && klk
+compro && klq
+compro && lleguen
+compro && pia
+compro && pregunten
+compro && proxy
+compro && proxys
+compro && qlq
+compro && sacando
+compro && scam
+compro && scammer
+compro && shein
+compro && shop
+compro && temu
+compro && usa
+compro && walmart
+compro && yap
+compro && ahli
+compro && ahliexpress
+compro && chc
+compro && dhrop
+compro && ehscriban
+compro && ehscriben
+compro && ghpay
+compro && khlk
+compro && khlq
+compro && lhleguen
+compro && phia
+compro && phregunten
+compro && phroxy
+compro && phroxys
+compro && qhlq
+compro && shacando
+compro && shcam
+compro && shcammer
+compro && shhein
+compro && shhop
+compro && themu
+compro && uhsa
+compro && whalmart
+compro && yhap
+compro ali
+compro aliexpress
+compro cc
+compro drop
+compro escriban
+compro escriben
+compro gpay
+compro klk
+compro klq
+compro lleguen
+compro pia
+compro pregunten
+compro proxy
+compro proxys
+compro qlq
+compro sacando
+compro scam
+compro scammer
+compro shein
+compro shop
+compro temu
+compro usa
+compro walmart
+compro yap
+compro ahli
+compro ahliexpress
+compro chc
+compro dhrop
+compro ehscriban
+compro ehscriben
+compro ghpay
+compro khlk
+compro khlq
+compro lhleguen
+compro phia
+compro phregunten
+compro phroxy
+compro phroxys
+compro qhlq
+compro shacando
+compro shcam
+compro shcammer
+compro shhein
+compro shhop
+compro themu
+compro uhsa
+compro whalmart
+compro yhap
